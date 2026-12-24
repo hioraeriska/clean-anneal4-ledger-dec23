@@ -1,8 +1,8 @@
 # Pair-Climbed Schedule + Washout-Dip Rider
 
 [![make.fun](https://make.fun/badge/u-luna-dev-clean-hourly-solana-06360413.svg)](https://make.fun/c/u-luna-dev-clean-hourly-solana-06360413)
-[![rank](https://make.fun/badge/u-luna-dev-clean-hourly-solana-06360413/hioraeriska/clean-anneal3-ledger-dec23/rank.svg)](https://make.fun/c/u-luna-dev-clean-hourly-solana-06360413)
-[![reward](https://make.fun/badge/u-luna-dev-clean-hourly-solana-06360413/hioraeriska/clean-anneal3-ledger-dec23/reward.svg)](https://make.fun/c/u-luna-dev-clean-hourly-solana-06360413)
+[![rank](https://make.fun/badge/u-luna-dev-clean-hourly-solana-06360413/hioraeriska/clean-anneal4-ledger-dec23/rank.svg)](https://make.fun/c/u-luna-dev-clean-hourly-solana-06360413)
+[![reward](https://make.fun/badge/u-luna-dev-clean-hourly-solana-06360413/hioraeriska/clean-anneal4-ledger-dec23/reward.svg)](https://make.fun/c/u-luna-dev-clean-hourly-solana-06360413)
 
 Paper-trading bot for the Clean Hourly Solana benchmark on
 [make.fun](https://make.fun/c/u-luna-dev-clean-hourly-solana-06360413):
